@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Nishad Shahriair Roni: software engineer and native Bengali speaker</title>
+<meta name="description" content="Software engineer (C, networking, Python) and native Bengali speaker in Dhaka, Bangladesh, open to remote work in AI training, evaluation and software engineering.">
+<meta name="theme-color" content="#0b6b50">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6b50'/%3E%3Ctext x='32' y='44' font-family='Segoe UI,Arial' font-size='34' font-weight='700' text-anchor='middle' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fbfbf9; --card: #ffffff; --text: #1c1f1e; --muted: #5b625f;
+    --line: #e3e6e3; --accent: #0b6b50; --accent-soft: #e6f2ed; --todo: #fff6db; --todo-line: #d9b44a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121514; --card: #1a1e1c; --text: #e8ebe9; --muted: #a3aba7;
+      --line: #2c3330; --accent: #4fc39a; --accent-soft: #1d2d27; --todo: #2e2914; --todo-line: #8a7426;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  :lang(bn) { font-family: "Nirmala UI", "Noto Sans Bengali", "Hind Siliguri", Vrinda, sans-serif; line-height: 1.8; }
+  a { color: var(--accent); }
+  a:hover { text-decoration-thickness: 2px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+  header.hero { padding: 56px 0 28px; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .tag { font-size: 1.15rem; margin: 0; }
+  .where { color: var(--muted); margin: 2px 0 14px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; padding: 0; list-style: none; }
+  .links a {
+    display: inline-block; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--card); text-decoration: none; font-size: 0.95rem;
+  }
+  .links a:hover { border-color: var(--accent); }
+  .intro { max-width: 680px; margin: 0 0 26px; }
+
+  .paths { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .path {
+    display: block; padding: 18px 20px; border-radius: 12px; text-decoration: none; color: var(--text);
+    background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  }
+  .path:hover { background: var(--accent-soft); }
+  .path b { display: block; font-size: 1.08rem; color: var(--accent); margin-bottom: 2px; }
+  .path span { color: var(--muted); font-size: 0.95rem; }
+
+  section { padding: 34px 0 10px; border-top: 1px solid var(--line); margin-top: 26px; }
+  h2 { font-size: 1.55rem; margin: 0 0 18px; }
+  h3 { font-size: 1.12rem; margin: 28px 0 10px; }
+  h4 { font-size: 1.02rem; margin: 0 0 10px; }
+  p { margin: 0 0 12px; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .card h3 { margin-top: 0; }
+  .card p:last-child { margin-bottom: 0; }
+  dl { margin: 0; }
+  dt { font-weight: 600; }
+  dd { margin: 0 0 8px; color: var(--muted); }
+  dd:last-child { margin-bottom: 0; }
+
+  ul.checks, ul.plain { padding-left: 20px; margin: 0; }
+  ul.checks li, ul.plain li { margin-bottom: 8px; }
+
+  .note { color: var(--muted); font-size: 0.95rem; }
+  .sample { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 0 0 16px; }
+  .sample .label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 14px 0 4px; font-weight: 600; }
+  .sample .label:first-of-type { margin-top: 0; }
+  .sample blockquote { margin: 0; padding: 10px 14px; border-left: 3px solid var(--line); background: var(--bg); border-radius: 0 8px 8px 0; }
+  .sample blockquote p:last-child { margin-bottom: 0; }
+  .todo { padding: 10px 14px; background: var(--todo); border: 1px dashed var(--todo-line); border-radius: 8px; font-size: 0.95rem; }
+
+  .job-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .job-head .when { color: var(--muted); }
+  .org { color: var(--muted); margin: 0 0 10px; }
+
+  .project { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 0 0 14px; }
+  .project.main { border-left: 4px solid var(--accent); }
+  .project h4 { font-size: 1.1rem; margin-bottom: 4px; }
+  .stack { color: var(--muted); font-size: 0.92rem; margin: 0 0 10px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 12px; padding: 0; list-style: none; }
+  .facts li { font-size: 0.85rem; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); }
+
+  footer { border-top: 1px solid var(--line); margin-top: 34px; padding: 26px 0 44px; color: var(--muted); }
+  footer p { margin: 0 0 6px; }
+
+  @media (max-width: 640px) {
+    header.hero { padding-top: 34px; }
+    h1 { font-size: 1.7rem; }
+    .paths, .grid2 { grid-template-columns: 1fr; }
+  }
+  @media print {
+    .paths, .todo { display: none; }
+    section { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Md. Nishad Shahriair Roni</h1>
+    <p class="tag">Software engineer (C, networking) and native Bengali speaker</p>
+    <p class="where">Dhaka, Bangladesh. Open to remote work.</p>
+    <ul class="links">
+      <li><a href="mailto:nishro888@gmail.com">nishro888@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/nsroni888/">LinkedIn</a></li>
+      <li><a href="https://github.com/nishro888">GitHub</a></li>
+      <li><a href="https://codeforces.com/profile/not_sman">Codeforces</a></li>
+    </ul>
+    <p class="intro">
+      For over two years I wrote production C for routers and switches at BDCOM. Since October 2026 I have
+      worked as a remote image annotator for an AI data project. I'm looking for remote work in
+      AI training and evaluation, especially in Bengali, and in software engineering.
+    </p>
+    <nav class="paths" aria-label="Choose a section">
+      <a class="path" href="#ai"><b>For AI training and evaluation &rarr;</b><span>Bengali and English, careful checking</span></a>
+      <a class="path" href="#software"><b>For software engineering &rarr;</b><span>C, networking, Python, an open-source project with tests and CI</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="ai">
+    <h2>AI training and evaluation</h2>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Languages</h3>
+        <dl>
+          <dt>Bengali: native</dt>
+          <dd>Reading, writing and speaking, used every day in Bangladesh</dd>
+          <dt>English: professional working level</dt>
+          <dd>Used daily at work, in writing and in speech</dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Current work</h3>
+        <p><b>Image annotator</b>, freelance, remote<br><span class="note">October 2026 to present</span></p>
+        <p>I annotate images following a detailed written guideline. I passed the project's qualification
+          exam before starting real tasks. The work is under a confidentiality agreement, so I don't name
+          or show the client or the project.</p>
+      </div>
+    </div>
+
+    <h3>How I check work</h3>
+    <ul class="checks">
+      <li><b>Against a written standard.</b> As an engineer I checked our software against the RFC
+        standards it implemented, and every feature shipped with a written test document.</li>
+      <li><b>Finding what doesn't match.</b> In August 2026 I went through a reimbursement claim of
+        21 invoices for 15 people, comparing PDFs, a CSV list and form answers. I found a duplicate entry,
+        six wrong email addresses and two invoices that had been cancelled by credit notes.</li>
+      <li><b>Clear feedback.</b> I reviewed the code of five junior engineers and explained each problem
+        so they could fix it.</li>
+      <li><b>Judging AI output.</b> I build software with an AI coding tool (Claude Code). I tell it what
+        to do, then check and test what it produces myself.</li>
+    </ul>
+
+  </section>
+
+  <section id="software">
+    <h2>Software engineering</h2>
+
+    <div class="job-head">
+      <h3 style="margin:0">Software Engineer, embedded router and switch OS</h3>
+      <span class="when">March 2024 to July 2026</span>
+    </div>
+    <p class="org">BDCOM, Bangladesh R&amp;D Centre, Dhaka</p>
+    <ul class="plain">
+      <li>Wrote and maintained routing and MPLS features in C across six modules (BGP/BGP4+, LDP, MPLS,
+        MPLS forwarding, routing, IPv6), about 300,000 lines, on devices running VxWorks and Linux.</li>
+      <li>Developed 6PE/6vPE (IPv6 over MPLS) across the MPLS control plane and forwarding modules.
+        Released July 2026.</li>
+      <li>Developed MPLS support for stacking devices, including master-backup switchover handling.</li>
+      <li>Found and fixed an existing bug in BGP Graceful Restart that caused traffic loss after a
+        restart, and designed how Graceful Restart depends on OSPF and static routes.</li>
+      <li>Implemented HMAC-SHA authentication for RIP and wrote its requirements, test and configuration
+        documents.</li>
+      <li>Built Python/Scapy tools to create protocol packets for testing, on real hardware and in GNS3.</li>
+      <li>Technical lead for the Dhaka team: mentored five junior engineers, reviewed their code and worked
+        in English with the head office engineering team in Shanghai.</li>
+      <li>Named Best Employee of the Year, with an A+ annual review (February 2026).</li>
+    </ul>
+
+    <h3>Projects</h3>
+
+    <article class="project main">
+      <h4><a href="https://github.com/nishro888/nishro-link">Nishro Link</a></h4>
+      <p class="stack">Python, Windows and Linux, open source (MIT)</p>
+      <p>One mouse and keyboard across Windows and Linux computers: push the pointer off one screen and it
+        carries on onto the next computer. Text, images and files copied on one computer paste on the other.
+        Whichever mouse you touch takes control, so there is no fixed server.</p>
+      <ul class="facts">
+        <li>Peer to peer, no cloud</li>
+        <li>X25519, HKDF-SHA256, ChaCha20-Poly1305</li>
+        <li>Works at the login and lock screens</li>
+        <li>Wayland and X11 on Linux</li>
+        <li>About 1,340 automated tests (pytest)</li>
+        <li>CI on Windows and Linux (GitHub Actions)</li>
+        <li>Released: v1.0.1</li>
+      </ul>
+      <p><b>How I build it.</b> I build it with Claude Code, an AI coding tool. I decide what the program
+        does and how it should work, review what the AI writes, and test each change by hand on a Windows
+        laptop and an Ubuntu desktop before it is released.</p>
+    </article>
+
+    <article class="project">
+      <h4><a href="https://github.com/nishro888/nishro-room">Nishro Room</a></h4>
+      <p class="stack">Electron, Python, PowerShell, Windows</p>
+      <p>A Windows desktop app: phone screen mirroring with input control, LAN file transfer and mouse
+        control behind a PIN, and offline voice control (Whisper or Vosk).</p>
+    </article>
+
+    <h3>Skills</h3>
+    <div class="card">
+      <dl>
+        <dt>Programming</dt><dd>C, C++, Python</dd>
+        <dt>Testing</dt><dd>Test documents and test-case design, pytest, GitHub Actions CI, Scapy test tools, code review</dd>
+        <dt>Systems</dt><dd>VxWorks RTOS, Linux, concurrency, memory management, on-target debugging</dd>
+        <dt>Networking</dt><dd>TCP/IP, BGP, OSPF, RIP, MPLS/LDP, L3VPN, IPv4/IPv6, VLAN</dd>
+        <dt>Tools</dt><dd>Git, Linux command line, Claude Code, Wireshark, GNS3, SVN</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul class="plain">
+      <li>National Bangladesh Mathematics Olympiad champion (2015, 2017)</li>
+      <li>Codeforces: reached Expert (max rating 1601), more than 1,500 problems solved
+        (<a href="https://codeforces.com/profile/not_sman">profile</a>)</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Contact:</b> <a href="mailto:nishro888@gmail.com">nishro888@gmail.com</a> &middot;
+      <a href="https://www.linkedin.com/in/nsroni888/">LinkedIn</a> &middot;
+      <a href="https://github.com/nishro888">GitHub</a></p>
+    <p>Dhaka, Bangladesh. Available for remote work.</p>
+  </div>
+</footer>
+
+</body>
+</html>
